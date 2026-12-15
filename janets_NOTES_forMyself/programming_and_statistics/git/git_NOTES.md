@@ -219,12 +219,15 @@ As of Aug 2021 now I have to use a personal access token instead of a password. 
 https://docs.github.com/en/get-started/getting-started-with-git/caching-your-github-credentials-in-git
 https://cli.github.com/manual/gh_auth_login 
 
-1.	from the command line, “gh auth login”
+1.	from the command line, `gh auth login`
 2.	choose GitHub.com
 3.	choose HTTPS
 4.	say Y to ‘authenticate git with my credentials’
 5.	paste my authentication token
 
+
+
+Notes from 2026:  may need to do `BROWSER=false gh auth login` and go to https://github.com/login/device then paste the token
 
 ## Big picture
 
