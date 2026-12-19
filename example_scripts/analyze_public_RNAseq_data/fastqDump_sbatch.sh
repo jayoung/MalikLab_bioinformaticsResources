@@ -24,4 +24,14 @@ SINGLE_ACCESSION="${ACCESSIONS[$SLURM_ARRAY_TASK_ID]}"
 SRAFILE="${SINGLE_ACCESSION}/${ACCESSIONS[$SLURM_ARRAY_TASK_ID]}.sra"
 
 echo "My accession: ${SINGLE_ACCESSION}"
-if test -f "${S
+if test -f "${SRAFILE}"; then
+    echo "$SRAFILE already exists"
+else
+    echo ""
+    echo "running prefetch"
+    prefetch ${SINGLE_ACCESSION}
+fi
+
+echo ""
+echo "running fastq-dump"
+fastq-dump --split-spot --split-3 --gzip ${SRAFILE}
