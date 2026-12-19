@@ -28,4 +28,4 @@ fi
 
 echo ""
 echo "running fastq-dump"
-fastq-dump --split-spot --split-3 --gzip  ${SRAFILE}
+fastq-dump --split-spot --split-3 --gzip ${SINGLE_ACCESSION}/${SRAFILE}
