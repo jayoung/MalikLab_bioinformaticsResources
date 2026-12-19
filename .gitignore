@@ -6,6 +6,7 @@
 .vscode
 slurm*
 
+fastqDump_sbatch_test
 alphafold_results
 fold_output
 logs_cluster
